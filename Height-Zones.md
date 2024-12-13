@@ -1,4 +1,4 @@
-The world of Pokemon Skyblock: Ghosts is divided into a number of vertical layers. Each layer is 32 blocks in height. The layers are named as follows:
+The world of Pokemon Skyblock: Ghosts is divided into a number of vertical layers. Each layer is 32 blocks in height. Height zone govern [Pokemon Spawning](https://github.com/Spydrouge/pixelmon-ghosts-16/wiki/Pokemon-by-Height) in the void and what loot can be found from [Rock Smash](https://github.com/Spydrouge/pixelmon-ghosts-16/wiki/Rock-Smash-Loot). The layers are named as follows:
 
 Names| Min | Max
 -- | -- | --
