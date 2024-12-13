@@ -1,4 +1,4 @@
-The quest book has a chapter devoted to what Pokemon can be found at what heights, and gives rough estimates of rareness. This page contains game-design information from the original Google Sheets used to place Pokemon in each location. 
+The quest book has a chapter devoted to what Pokemon can be found at what heights, and gives rough estimates of rareness. This page contains that game-design information. Too see what y-levels each layer covers, see the [[Height Zones]]
 
 This document is not guaranteed to always be updated, but it does provide you with a reasonable quick glance at what's where and
 
