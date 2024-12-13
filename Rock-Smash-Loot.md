@@ -1,4 +1,4 @@
-Remember that, owed to a Pixelmon bug, Rock Smash deletes blocks that it is used on. Therefore, only use it on blocks you can afford to destroy! What follows is the game-design information concerning Rock Smash. 
+Remember that, owed to a Pixelmon bug, Rock Smash deletes blocks that it is used on. Therefore, only use it on blocks you can afford to destroy! What follows is the game-design information concerning Rock Smash. If you would like to instead see a brief overview of what fossils can be found where, have a look at the [Rock Smash Fossil Table](https://github.com/Spydrouge/pixelmon-ghosts-16/wiki/Rock-Smash-Fossils)
 
 Layer | Item | Rarity
 -- | -- | --
