@@ -1,7 +1,8 @@
 # Tinker's Construct  
 
-Both [TiCBC](https://www.curseforge.com/minecraft/mc-mods/ticbc) and [Materialis](https://www.curseforge.com/minecraft/mc-mods/materialis) are included on the map.
+The best resources for Tinker's Construct is Slimeknight's own _extremely_ extensive website. But for quick reference, here's some links you might like.
+[1.16.5 Material guide](https://docs.google.com/spreadsheets/d/1fx9SF4K_6Eg9LBCuaV43bdyuh5KgNZsAIY6fkYAFbYQ/edit?gid=687155351#gid=687155351)
+[1.16.5 Trait and Upgrade guide](https://docs.google.com/spreadsheets/d/18duuzGfy3-AF9zUTsl_wg-osdjykvkZzpJT2EiR5UuM/edit?gid=0#gid=0)
+[1.16.5 Tool type guide](https://docs.google.com/spreadsheets/d/1SLqUg2Rg3HxTaJD97gXw3fipkz-jTY78k8JrunJhFic/edit?gid=1372615828#gid=1372615828)
 
-Here is [Tinker's Construct's main 1.16.5 guide file](https://docs.google.com/spreadsheets/d/17qwV8UOR0DBsUqbxyernG4e4LtjAZ55DMAqnJWc2kLw/edit?gid=713076058#gid=713076058) for its core materials.
-
-While I swear I found a resource that included all three while I was developing, it's up and gone missing on me. 
+Both [TiCBC](https://www.curseforge.com/minecraft/mc-mods/ticbc) and [Materialis](https://www.curseforge.com/minecraft/mc-mods/materialis) are also included, but they do not publish such in-depth documentation. Since some of their materials are also seriously overpowered, they were nerfed for this modpack. 
