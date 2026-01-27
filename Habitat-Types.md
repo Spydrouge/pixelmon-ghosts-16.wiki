@@ -1,0 +1,26 @@
+
+When designing a habitat for a Pokemon, it helps to know vanilla Pixelmon spawn rules. Pokemon can be effected by...
+1. The floor block 
+2. Whether there is a roof  
+3. What "nearby blocks" exist.
+
+# Floor Blocks  
+
+The block the floor is made of *matters.* To understand spawning in your void overworld, you need to think of blocks as being divided into the following categories:
+
+1. Natural "Land" Blocks - Grass, dirt, stone, granite, raw sandstone, terracotta, etc. This is used for both "Outside" and "Underground biomes.
+2. Unnatural Blocks - Bricks, cobblestone, planks, carved sandstone, glazed terracotta, etc. This is used for both "Manmade" and "Manmade" biomes.
+3. Treetop - These are almost exclusively leaves. 
+4. Water - I hope this is self explanatory.
+5. Sand - This is a special category not included in vanilla Pixelmon. All sand is included. Just sand. This is used for both beaches and deserts.
+
+| Habitat Title | Block Type | Roof? | Nearby Blocks? |
+|----|----|----|----|
+| Outside | Natural "Land" Blocks | | |
+| Manmade | Unnatural Blocks| | |
+| Underground | Natural "Land" Blocks |✓| |
+| Indoors | Unnatural Blocks | | |
+| Water | Water | | |
+| Underground Water |Water |✓| |
+| Beach | Sand | | Water|
+| Desert | Sand | | No Water >:( |
