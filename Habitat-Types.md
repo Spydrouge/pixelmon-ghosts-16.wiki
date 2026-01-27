@@ -20,6 +20,7 @@ The block the floor is made of *matters.* To understand spawning in your void ov
 | Manmade | Unnatural Blocks| | |
 | Underground | Natural "Land" Blocks |✓| |
 | Indoors | Unnatural Blocks | | |
+| Treetop| Treetop/Leaves| | |
 | Water | Water | | |
 | Underground Water |Water |✓| |
 | Beach | Sand | | Water|
