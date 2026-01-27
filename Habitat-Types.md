@@ -1,5 +1,6 @@
 
 When designing a habitat for a Pokemon, it helps to know vanilla Pixelmon spawn rules. Pokemon can be effected by...
+
 1. The floor block 
 2. Whether there is a roof  
 3. What "nearby blocks" exist.
@@ -13,6 +14,8 @@ The block the floor is made of *matters.* To understand spawning in your void ov
 3. Treetop - These are almost exclusively leaves. 
 4. Water - I hope this is self explanatory.
 5. Sand - This is a special category not included in vanilla Pixelmon. All sand is included. Just sand. This is used for both beaches and deserts.
+
+If you are uncertain whether a block is natural or unnatural, you can look in \openloader\data\ghosts\data\pixelmon\config\betterspawnerconfig.json, where the primary categories you want to look at are "land" "structure" and "treetop". 
 
 | Habitat Title | Block Type | Roof? | Nearby Blocks? |
 |----|----|----|----|
