@@ -1,5 +1,5 @@
 
-When designing a habitat for a Pokemon, it helps to know vanilla Pixelmon spawn rules. Pokemon can be effected by...
+When designing a habitat for a Pokemon, consult the Vertical Pokedex! But what if you don't quite understand what the Vertical Pokedex wants from you? Well, it helps to know vanilla Pixelmon spawn rules. Pokemon can be effected by...
 
 1. The floor block 
 2. Whether there is a roof  
