@@ -1,6 +1,6 @@
 The quest book has a chapter devoted to what Pokemon can be found at what heights, and gives rough estimates of rareness. This page contains that game-design information. Too see what y-levels each layer covers, see the [[Height Zones]]
 
-This document is not guaranteed to always be updated, but it does provide you with a reasonable quick glance at what's where and
+This document is not guaranteed to be updated, but it does provide you with a reasonable quick glance. The in-game Vertical Pokedex is likely to be more accurate, and it's recommended you use /checkspawns to ensure a habitat has been built correctly, and that there aren't any bugs with it.  
 
 Layer | Terrain | Pokemon | % 
 -- | -- | -- | --
