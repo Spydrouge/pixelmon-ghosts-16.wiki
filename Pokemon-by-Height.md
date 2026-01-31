@@ -152,6 +152,7 @@ Ice Layer 224 |   |   |  
   |   | Shellder (Beach) | 31.41%
   |   | Cloyster | 3.14%
   |   | Eiscue | 2.62%
+  |   | Delibird | 0.00%
   |   |   |  
   | Desert |   |  
   |   | Togedamaru | 85.71%
@@ -518,6 +519,8 @@ Soil Layer 96 |   |   |  
   |   | Burmy | 47.81%
   |   | Wormadam | 2.39%
   |   | Spinarak | 23.90%
+  |   | Joltik | 0.00%
+  |   | Taroutula | 0.00%
   |   | Nincaida | 7.97%
   |   | Cherubi | 15.94%
   |   | Smoliv | 0.00%
