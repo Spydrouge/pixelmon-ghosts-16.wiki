@@ -234,7 +234,6 @@ Air Layer 192 |   |   |  
   |   | Swellow | 6.64%
   |   | Fletchling | 0.00%
   |   | Rowlet | 0.33%
-  |   | Torchic | 0.00%
   |   | Icy Snow Vivillion | 19.93%
   |   |   |  
   | Desert |   |  
